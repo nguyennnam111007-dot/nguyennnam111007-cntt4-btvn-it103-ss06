@@ -1,0 +1,32 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: cursive;
+    background-color: #fff7ed;
+    color: #92400e;
+}
+
+
+.header {
+    background-color: #fde68a;
+    text-align: center;
+    padding: 12px;
+}
+
+
+.nav {
+    background-color: #fed7aa;
+    text-align: center;
+    padding: 10px;
+}
+
+.footer {
+    background-color: #78350f;
+    color: #fff7ed;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
